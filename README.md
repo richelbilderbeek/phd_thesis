@@ -1,5 +1,7 @@
 # Thesis
 
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/phd_thesis/).
+
 Branch   |[![Travis CI logo](pics/TravisCI.png)](https://travis-ci.com)
 ---------|-------------------------------------------------------------------------------------------------------------------------------------------
 `master` |[![Build Status](https://travis-ci.com/richelbilderbeek/phd_thesis.svg?branch=master)](https://travis-ci.com/richelbilderbeek/phd_thesis)
